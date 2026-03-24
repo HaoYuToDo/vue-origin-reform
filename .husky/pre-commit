@@ -1,1 +1,13 @@
-npx lint-staged
+#!/bin/sh
+
+printf "\033[0;34m=================================================\033[0m\n"
+printf "\033[0;34m🚨 [1/2] 正在进行代码格式与规范检查 (pre-commit)...\033[0m\n"
+printf "\033[0;34m=================================================\033[0m\n\n"
+
+if npx lint-staged; then
+  printf "\n\033[0;32m✅ pre-commit: 代码检查通过！\033[0m\n"
+else
+  printf "\n\033[0;31m❌ pre-commit 检查失败：请根据上方的报错信息，修复你的代码问题！\033[0m\n"
+  printf "\033[0;33m👉 提示: 检查上方红色报错的行号，修复代码后重新执行 git add . 和 git commit\033[0m\n\n"
+  exit 1
+fi

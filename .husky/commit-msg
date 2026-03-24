@@ -1,1 +1,14 @@
-npx --no -- commitlint --edit ${1}
+#!/bin/sh
+
+printf "\n\033[0;34m=================================================\033[0m\n"
+printf "\033[0;34m🚨 [2/2] 正在检查提交信息格式 (commit-msg)...\033[0m\n"
+printf "\033[0;34m=================================================\033[0m\n\n"
+
+if npx --no -- commitlint --edit "${1}"; then
+  printf "\n\033[0;32m✅ commit-msg: 提交信息格式正确！\033[0m\n"
+else
+  printf "\n\033[0;31m❌ commit-msg 检查失败：提交信息格式不规范！\033[0m\n"
+  printf "\033[0;33m👉 规范示例: feat: 新增登录功能 (注意冒号必须是英文冒号，且后面有个空格)\033[0m\n"
+  printf "\033[0;33m👉 常见类型: feat(新功能), fix(修bug), docs(文档), style(格式), refactor(重构), test(测试), chore(构建)\033[0m\n\n"
+  exit 1
+fi
