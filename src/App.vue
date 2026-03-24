@@ -8,6 +8,10 @@ import TheWelcome from './components/TheWelcome.vue'
     <img alt="Vue logo" class="logo" src="./assets/logo.svg" width="125" height="125" />
     <!-- <div v-for="item in [1, 2, 3, 4]"></div> -->
     <div>测试</div>
+    <ul>
+      <!-- 这里故意不写 :key="item" -->
+      <!-- <li v-for="item in [1, 2, 3]">{{ item }}</li> -->
+    </ul>
     <div class="wrapper">
       <HelloWorld msg="You did it!" />
     </div>
