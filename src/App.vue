@@ -1,10 +1,7 @@
-<script setup>
-import HelloWorld from './components/HelloWorld.vue'
-import TheWelcome from './components/TheWelcome.vue'
-</script>
+<script setup></script>
 
 <template>
-  <header>
+  <div class="flex justify-center p-100">
     <img alt="Vue logo" class="logo" src="./assets/logo.svg" width="125" height="125" />
 
     <div class="flex items-center gap-2 text-sm text-red-600">UnoCSS 已生效</div>
@@ -17,10 +14,5 @@ import TheWelcome from './components/TheWelcome.vue'
     </ul>
     <button>按钮</button>
     <input placeholder="输入框" />
-    <img src="https://via.placeholder.com/200x80" alt="demo" />
-  </header>
-
-  <main>
-    <TheWelcome />
-  </main>
+  </div>
 </template>
