@@ -8,38 +8,19 @@ import TheWelcome from './components/TheWelcome.vue'
     <img alt="Vue logo" class="logo" src="./assets/logo.svg" width="125" height="125" />
 
     <div class="flex items-center gap-2 text-sm text-red-600">UnoCSS 已生效</div>
+
+    <h1>标题 H1</h1>
+    <p>这是一段普通文本</p>
+    <ul>
+      <li>列表项 1</li>
+      <li>列表项 2</li>
+    </ul>
+    <button>按钮</button>
+    <input placeholder="输入框" />
+    <img src="https://via.placeholder.com/200x80" alt="demo" />
   </header>
 
   <main>
     <TheWelcome />
   </main>
 </template>
-
-<style scoped>
-header {
-  line-height: 1.5;
-}
-
-.logo {
-  display: block;
-  margin: 0 auto 2rem;
-}
-
-@media (width >= 1024px) {
-  header {
-    display: flex;
-    place-items: center;
-    padding-right: calc(var(--section-gap) / 2);
-  }
-
-  .logo {
-    margin: 0 2rem 0 0;
-  }
-
-  header .wrapper {
-    display: flex;
-    place-items: flex-start;
-    flex-wrap: wrap;
-  }
-}
-</style>
