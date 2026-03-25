@@ -6,15 +6,8 @@ import TheWelcome from './components/TheWelcome.vue'
 <template>
   <header>
     <img alt="Vue logo" class="logo" src="./assets/logo.svg" width="125" height="125" />
-    <div v-for="(item, index) in [1, 2, 3, 4]" :key="index">{{ item }}</div>
-    <div>测试222</div>
-    <ul>
-      <!-- 这里故意不写 :key="item" -->
-      <!-- <li v-for="item in [1, 2, 3]">{{ item }}</li> -->
-    </ul>
-    <div class="wrapper">
-      <HelloWorld msg="You did it!" />
-    </div>
+
+    <div class="flex items-center gap-2 text-sm text-red-600">UnoCSS 已生效</div>
   </header>
 
   <main>
