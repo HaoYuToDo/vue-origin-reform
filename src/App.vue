@@ -19,15 +19,15 @@
       </p>
       <div class="mt-5 flex items-center justify-between text-sm text-slate-700">
         <div class="flex flex-col items-center gap-2">
-          <span class="i-ant-design-home-filled text-2xl text-orange-500" />
+          <i class="i-ant-design-home-filled text-2xl text-orange-500" />
           <span>首页</span>
         </div>
         <div class="flex flex-col items-center gap-2">
-          <span class="i-ant-design-setting-filled text-2xl text-violet-500" />
+          <i class="i-ant-design-setting-filled text-2xl text-violet-500" />
           <span>设置</span>
         </div>
         <div class="flex flex-col items-center gap-2">
-          <span class="i-ant-design-heart-filled text-2xl text-rose-500" />
+          <i class="i-ant-design-heart-filled text-2xl text-rose-500" />
           <span>收藏</span>
         </div>
       </div>
